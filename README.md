@@ -2,6 +2,10 @@
 
 > **➡️ Successor project:** this notebook is the original exploration. The maintained, tested, zero-dependency implementation is **[persian-name-intelligence](https://github.com/AtillaAiGroup/persian-name-intelligence)** — a dictionary-first hybrid with a character n-gram Naive Bayes model from scratch and a transparent 308-name hand-curated seed dataset, with honest held-out metrics. New users should start there; this repo is kept for the original notebook and history.
 
+![Persian Name Gender Detection — honest archive with maintained successor persian-name-intelligence](docs/assets/overview.svg)
+
+![Migration — original notebook versus tested successor package](docs/assets/architecture.svg)
+
 A Jupyter notebook exploring gender detection of Persian first names with machine learning and linguistic analysis, by [AtillAI](https://atillai.ir).
 
 ## What's here
